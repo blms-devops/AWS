@@ -1,6 +1,22 @@
 # What is Cloud computing ? what are benefits in it?
  Cloud computing is the on-demand delivery of IT resources over the internet with pay-as-you-go pricing.
 Benefits are cost savings, security, scalability and flexibility.
+# Cloud types (Deployment models)?
+Public cloud (cloud-based): Third-party providers (like AWS, MS Azure and Google Cloud) own, manage and
+maintain the hardware and servers, delivering services over the internet on a multi-tenant, pay-as-you-go basis.
+Private cloud(on-prem) : Dedicated infrastructure used by a single organization, either hosted on-premises 
+or run by a third party in a single-tenant setup.
+Hybrid cloud: Connects private cloud or on-premises environments with public cloud resources
+so data and apps can move between them.
+# Cloud Service Models?
+The 3 main cloud service models are IaaS, PaaS, SaaS.
+Infrastructure as a Service: Rents basic virtualized building blocks like servers, storage, and networks.
+You manage the OS, apps and data. Provider handles physical hardware.
+PaaS: Gives developers a ready-made environment runtimes, databases and tools to build and deploy apps
+without worrying about underlying servers or operating systems.
+Eg: Google App Engine,  Azure app service, AWS Elastic Beanstalk, Google cloud run.
+SaaS: Delivers finished, ready-to-use apps over the internet usuaally by subscription. 
+Provider runs everything from infrasturcture to software updates. Eg: Google workspace,O365,Salesforce,Zoom.
 # How to communicate with AWS 
 There are 3 main interfaces to communicate with AWS are:
 1 AWS Management console: is a web based graphical user interface, we can access through browser. 
@@ -24,7 +40,10 @@ IP addresses and lambda functions to improve availability, fault tolerance and s
 # Network Services ?
 A logically isolated section of AWS where you launch resources in a virtual network you define.
 Subnets: Sections of a VPC used to organize resources.
-internet gateway
+internet gateway ?
+A horizontally scaled, redudant and highly available VPC component that enables
+two-way communication between your VPC and the internet.
+
 
 
 
