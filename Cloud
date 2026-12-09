@@ -9,7 +9,8 @@ maintain the hardware and servers, delivery of IT resources over the internet wi
 Private cloud(on-prem) : Dedicated infrastructure used by a single organization, either hosted on-premises 
 or run by a third party in a single-tenant setup.
 
-HybridCloud: Connects private cloud or on-premises environments with public cloud resources so data & apps can move between them.
+HybridCloud: is combination of private and public cloud.
+It Connects private cloud environments with public cloud resources so data & apps can move between them.
 
 # Cloud Service Models?
 The 3 main cloud service models are IaaS, PaaS, SaaS.
