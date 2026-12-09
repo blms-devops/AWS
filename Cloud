@@ -41,10 +41,9 @@ and control costs.
 Automatically distributes incoming application traffic across multiple targets. Such as EC2 instances, containers,
 IP addresses and lambda functions to improve availability, fault tolerance and scalability.
 # Network Services ?
-A logically isolated section of AWS where you launch resources in a virtual network you define.
+VPC: A logically isolated section of AWS where you launch resources in a virtual network you define.
 Subnets: Sections of a VPC used to organize resources.
-internet gateway ?
-A horizontally scaled, redudant and highly available VPC component that enables two-way communication between your VPC and the internet.
+internet gateway: A horizontally scaled, redudant and highly available VPC component that enables two-way communication between your VPC and the internet.
 
 
 
