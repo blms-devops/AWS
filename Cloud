@@ -3,19 +3,21 @@
 Benefits are cost savings, security, scalability and flexibility.
 
 # Cloud types (Deployment models)?
-Public cloud (cloud-based): Third-party providers (like AWS, MS Azure and Google Cloud) own, manage and
-maintain the hardware and servers, delivering services over the internet on a multi-tenant, pay-as-you-go basis.
+Public cloud (cloud-based): Third-party providers own(like AWS, MS Azure and Google Cloud). They manage and
+maintain the hardware and servers, delivery of IT resources over the internet with pay-as-you-go pricing.
 
 Private cloud(on-prem) : Dedicated infrastructure used by a single organization, either hosted on-premises 
 or run by a third party in a single-tenant setup.
 
-Hybrid cloud: Connects private cloud or on-premises environments with public cloud resources so data and apps can move between them.
+HybridCloud: Connects private cloud or on-premises environments with public cloud resources so data & apps can move between them.
 
 # Cloud Service Models?
 The 3 main cloud service models are IaaS, PaaS, SaaS.
 
-Infrastructure as a Service: Rents basic virtualized building blocks like servers, storage, and networks. You manage the OS, apps and data. Provider handles physical hardware.
-PaaS: Gives developers a ready-made environment runtimes, databases and tools to build and deploy apps without worrying about underlying servers or operating systems.
+Infrastructure as a Service: Rents basic virtualized building blocks like servers, storage, and networks. You manage the OS,
+apps and data. Provider handles physical hardware.
+PaaS: Gives developers a ready-made environment runtimes, databases and tools to build and deploy apps without worrying about 
+underlying servers or operating systems.
 Eg: Google App Engine,  Azure app service, AWS Elastic Beanstalk, Google cloud run.
 SaaS: Delivers finished, ready-to-use apps over the internet usually by subscription. 
 Provider runs everything from infrasturcture to software updates. Eg: Google workspace,O365,Salesforce,Zoom.
@@ -24,26 +26,35 @@ Provider runs everything from infrasturcture to software updates. Eg: Google wor
 There are 3 main interfaces to communicate with AWS are:
 1 AWS Management console: is a web based graphical user interface, we can access through browser. 
 2 AWS CLI Command Line Interface: is an open-source tool, we can install on our Windows, MacOS, Linux terminal.
-3 AWS SDKs Software developement kits: are language specific code libraries (available for Python,JS, java,C#..) that you import directly into your own s/w applications.
+3 AWS SDKs Software developement kits: are language specific code libraries (available for Python,JS, java,C#..) that you
+import directly into your own s/w applications.
 
 # AWS Global Infrastructure?
-AWS infrastructure consists of Regions. There are physical locations around the world, each containing multiple Available Zones (isolated data centers with redundant power and networking).
-
+AWS infrastructure consists of Regions. There are physical locations around the world, each containing multiple 
+Availability Zones(isolated data centers with redundant power and networking).
+Regions:  
+Availability zones:
+Edge Locations:
+Local zones:
 # AWS Service categories?
 Compute: Run applications (server: EC2, server-less: Lambda)
 Storage: stores the data (EBS Elastic Block Storage, EFS File Storage, S3: Object Storage)
 Databases: Manage data (Oracle, PostGres, MySql, DynamoDB, RDS)
 Security : Control access (IAM, KMS)
+
 # EC2 Autoscaling ?
 Automatically adds or remvoes EC2 instances based on demand,schedules, or health checks to keep your app available
 and control costs.
+
 # Load Balancer ?
 Automatically distributes incoming application traffic across multiple targets. Such as EC2 instances, containers,
 IP addresses and lambda functions to improve availability, fault tolerance and scalability.
+
 # Network Services ?
 VPC: A logically isolated section of AWS where you launch resources in a virtual network you define.
 Subnets: Sections of a VPC used to organize resources.
-internet gateway: A horizontally scaled, redudant and highly available VPC component that enables two-way communication between your VPC and the internet.
+internet gateway: A horizontally scaled, redudant and highly available VPC component that 
+enables two-way communication between your VPC and the internet.
 
 
 
