@@ -6,7 +6,7 @@ Benefits are cost savings, security, scalability and flexibility.
 Public cloud (cloud-based): Third-party providers own(like AWS, MS Azure and Google Cloud). They manage and
 maintain the hardware and servers, delivery of IT resources over the internet with pay-as-you-go pricing.
 
-Private cloud(on-prem) : Dedicated infrastructure used by a single organization, either hosted on-premises 
+Private cloud : Dedicated infrastructure used by a single organization, either hosted on-premises 
 or run by a third party in a single-tenant setup.
 
 HybridCloud: is combination of private and public cloud.
