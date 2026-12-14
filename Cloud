@@ -34,11 +34,17 @@ import directly into your own s/w applications.
 Is the worldwide physical network of data centers, servers, networking equipment, and cloud facilities that Amazon
 uses to provide cloud services.
 Regions:  A Region is a geographical area containing AWS data centers.
-Availability zones: is one or more data centers within a Region, each with independent power,networking, and connectivity.
-Every Region has at least three AZs.
-Edge Locations: Content is delivered faster because it comes from the Edge Location nearest to the user, not the origin server.
-(Caching stores copies of frequently accessed data closer to users, reducing the need to fetch data from the origin server every time.)
-Local zones: 
+Availability zones:
+ AZs‌‍‌‍‍ consist‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‌‍‌‍‌‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‍‌‍‍‍‌‌‍‌‌‌‍‌‌‌‍‍‍‌‌‌‍‍‍‌‌‍‍‌‍‌‍‌‍‍ of‌‍ one‌‌ or‍‍ more‌‌‌ discrete‌‌‌‌‌‌ data‌‌‌‌‍‍ centers,‌‌‍‍‌ each‍‌‌‍ with‌‌‌ redundant‌‌‌‌ power,‌‍‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‌‍‌‍‌‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‍‌‌‌‌‌‌‌‍‌‌‍‌‌‍‍‍‍‌‌‌‌‌‍‍‍‌‍‌‌‌‌‌‌‍‌‌‌‍ networking,‌‌‍‌‍‍ and‌‌‌ connectivity,‍‍‌‍‍ 
+and‌‍‌‍ housed‌‍‌‍ in‌‍‌‍ separate‍‌‌‍‌ facilities.‌‌‌‌‍‍ Using‌‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‌‍‌‍‌‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‌‌‍‌‍‍‍‍‍‍‍‌‌‍‌‌‌‌‍‍‍‌‍‍‌‍‌‍‌‌‍‌ multiple‌‍‌ AZs‌‌‌ can‌‌‌‌ protect‍ your‍‌‌‌ applications‍‍‍‍ from‍‍ the‍‌ failure‌ 
+of‌ a‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‌‍‌‍‌‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‍‍‍‌‍‍‍‍‍‍‍‌‌‌‌‌‌‌‍‌‌‌‌‌‍‌‍‌‌‌‌‌‌‌‍‍‍‍‍ single‍‌‍‌ location‍‍‍ in‍‌ the‌ Region.‍‌‌‌‍‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‍‌‌‍‍‌‍‌‌‍‍‌‍‌‌‌‌‍‌‌‌‌‌‌‍‌‌‍‍‌‍‍‌‍‌‌‍
+an AZ is an isolated infrastructure location within that Region.
+Edge Location:Content is delivered faster because it comes from the Edge Location nearest to the user,not the origin server.
+Edge‌‌‌ locations,‌‌‍‌‌‌‌‌ are‍‍ part‍‍‍‍ of‍‍‍ the‍‌ AWS‌‌‍‍‌ content‌‌‍‌ delivery‌‌‍‍‍ network‍‌ (CDN).‌‍‍‍‌‍ 
+They‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‍‍‍‌‍‌‍‍‍‌‍‌‌‍‍‌‍‌‍‌‍‌‍‌‌‍‌‍‌‌‍‍‌‍‍‌‌‌‍‍‍‍‌‌‍‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‍‍‍‍‌‍‌‍‍‍‍‍‍‍‌‍‍‍‍‍‌‌‌‌‌‍‌‌‍‍‍‍‍‌‌‌‌‌‍‌‍‌ are‌‍‍ optimized‌ for‌‌‍‍‌ content‍‌ delivery,‌‍‌‍‌ not‌‌ directly‍‍‍ tied‍‌‍ to‍‌‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‍‍‍‌‍‌‍‍‍‌‍‌‌‍‍‌‍‌‍‌‍‌‍‌‌‍‌‍‌‌‍‍‌‍‍‌‌‌‍‍‍‍‌‌‍‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‌‍‌‌‌‍‍‌‍‌‌‌‌‌‌‌‍‌‍‍‌‍‍‌‍‌‌‌‍‌‌‌‌‍‍‍‍‌‍‍‌‍‌‌‍ Availability‌‍‌‌ Zones.‍‌‌‍‌‌‌‍‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‌‍‍‌‌‌‍‍‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‍‍‌‍‍‌‌‍‌‌‍‌‍‍‌‌‌‍‍
+Local zones: A Local Zone is an extension of an AWS Region that places AWS services closer to a particular city.
+Suppose your application is hosted in the US East (N. Virginia) Region, but your customers are in Los Angeles.
+A Local Zone in Los Angeles can help run certain workloads closer to those customers.
 
 # AWS Service categories?
 
@@ -48,10 +54,20 @@ Storage: stores the data (EBS Elastic Block Storage, EFS File Storage, S3: Objec
 Databases: Manage data (Oracle, PostGres, MySql, DynamoDB, RDS)
 Security : Control access (IAM, KMS)
 
-##### Network Services ?
-#VPC: A logically isolated section of AWS where you launch resources in a virtual network you define.
-#Subnet: Sections of a VPC used to organize resources.
-#Internet gateway: A horizontally scaled, redudant and highly available VPC component that enables two-way communication between your VPC and the internet.
+##### Network Services ######
+
+#VPC:An AWS VPC is a logically isolated virtual network in AWS where you can launch and manage resources such as
+EC2 instances, databases, and other cloud services.
+
+#Subnet: are‍‌ essentially‌‍ segments‌‌‌ of‍‌ your‌‍‍ VPC,‌‍‍‌‌‍ allowing‌‌‌ you‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‌‍‌‍‍‌‌‌‌‍‌‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‌‍‌‍‍‍‌‍‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‍‌‌‌‍‍‌‍‌‍‍‌‌‌‌‌‌‌‍‍‍‌‍‌‍‍‌‌‌‌‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‍‌‍‍‌‍‌‌‌‌‍‌‍‍‌‍‌‍‌‌‍‌‌‍‌‌‍‍‍‍‍‍‌‌‌ to‌ divide‍‌‌ your‍‍‍ VPC‌‌‌‍‍ into‍ smaller,‌‍‌‍‌manageable‍‌‌‌‌ sections.‌‍‍‌
+A‌‌‍‌‍‌ subnet‍‍‍ is‍ a‍‍ range‌‌ of‍‌‌‌‍‌ IP‍‍‍‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‌‍‌‍‍‌‌‌‌‍‌‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‌‍‌‍‍‍‌‍‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‍‌‌‌‍‍‌‍‌‍‍‌‌‌‌‌‌‌‍‍‍‌‍‌‍‍‌‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‍‌‌‌‌‌‌‍‌‌‌‌‌‍‌‍‍‌‌‌‌‌‌‍‍‍‍‍‌‍‍‍‌‌‌‌‍‍‌ addresses‌‌ in‍‍‍ your‌‍‌‍ VPC
+Private‍‍‌‌‌‍‌ subnets‍ are‌ designed‌‍ to‌ isolate‍‍ resources‌‌ that‌‍ shouldn't‍‍ be‌‍ directly‌‍ exposed‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‍‍‌‌‍‌‍‌‍‌‌‍‌‍‌‌‌‌‍‌‌‍‍‍‌‍‍‌‍‌‍‍‍‍‍‍‍‍‍‍‌‍‌‍‍‌‍‍‌‍‍‍‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‍‌‍‌‍‌‍‌‌‌‌‍‌‌‍‍‌‌‍‌‍‌‍‌‍‍‍‍‌‌‍‌‌‍‌ to the‍ public‌‌‍‌ internet.‌‌‌ 
+Can‌‍‌‌‌‌ be‍‍ used‍‍‌‍‌ to‌‍ share‍‍‌ public‍‌‌‍‌ resources‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‌‌‌‍‌‌‍‍‌‍‍‌‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‌‌‌‌‍‌‌‌‌‌‍‍‍‌‍‌‌‍‌‌‍‍‌‌‌‌‍‍‍‍‌‌‍‍‍‍‌‌‍‌‌‍‌‌‌‍‌‌‍‍‌‍‍‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‍‌‍‌‍‌‌‌‌‍‍‍‌‍‌‍‍‍‌‌‍‍‍‍‍‌‌‌‌‌‌‌‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‌‌‌‍‌‌‍‍‌‍‍‌‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‌‌‌‌‍‌‌‌‌‌‍‍‍‌‍‌‌‍‌‌‍‍‌‌‌‌‍‍‍‍‌‌‍‍‍‍‌‌‍‌‌‍‌‌‌‍‌‌‍‍‌‍‍‌‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‍‌‌‌‌‌‌‌‌‍‍‌‌‌‌‌‌‌‌‍‍‌‌‌‍‌‌‌‍‌‌‌‌‍‍‌‌‍‌‌‌‍‌‌‌‍‌‌‍‍‌‍‍‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‌‍‍‌‍‌‍‍‌‌‌‌‍‍‌‍‌‍‍‌‌‍‍‍‌‍‌‌‍‍‌‍‌‌‍‌‌‌‍‌‌‍‍‌‍‍‌‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‍‍‍‌‍‍‍‍‌‌‍‍‌‌‌‌‍‌‍‌‍‌‍‍‌‌‌‌‍‌‌‌‌‍‌‍‌‍‌‌‌‍‌‌‌‍‌‌‍‍‌‍‍‌‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‍‌‌‍‍‌‌‍‌‍‍‌‌‌‍‌‍‍‍‍‌‍‍‌‍‌‍‌‌‌‌‍‌‌‍‍‍
+Can‍‌‍‍ be‌‍‌‍ used‍‍‍‍ to‌‌‌‍ organize‌‌ your‍‌ resources‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‌‍‌‍‌‌‍‍‍‍‌‌‌‌‌‌‍‌‍‍‍‌‍‌‌‌‌‍‌‍‍‍‌‍‌‍‌‍‍‌‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‍‌‍‌‍‌‍‌‌‌‌‍‌‌‍‌‍‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‌‍‌‍‌‌‍‍‍‍‌‌‌‌‌‌‍‌‍‍‍‌‍‌‌‌‌‍‌‍‍‍‌‍‌‍‌‍‍‌‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‍‌‌‌‌‌‌‌‌‍‌‍‌‍‌‌‌‍‌‌‍‌‌‍‍‌‍‍‌‍‍‍‌‌‌‍‍‌‌‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‍‌‍‌‌‌‌‍‍‍‍‍‍‍‌‌‌‌‍‌‍‌‌‍‍‍‍‍‌‌‌‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌
+Can‍‍‌‌‌‍‍ be‍‍‍ used‍‌‌ to‍‌‍‌ isolate‌‌‌‌ resources‌‍ and keep‍‍ them‌‌‍‌‍ private‌‌‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‌‌‍‍‌‍‌‌‍‌‌‌‌‍‍‍‍‍‌‌‍‍‍‌‌‌‌‌‍‍‍‌‌‌‍‌‍‌‌‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‍‌‍‍‍‍‌‌‌‌‌‍‌‍‍‍‍‌‌‌‌‌‍‍‌‌‍‌‍‌‍‍‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‌‌‍‍‌‍‌‌‍‌‌‌‌‍‍‍‍‍‌‌‍‍‍‌‌‌‌‌‍‍‍‌‌‌‍‌‍‌‌‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‍‌‌‌‌‌‌‍‌‍‍‍‌‌‌‌‍‍‌‌‌‍‌‌‌‌‌‌‌‌‌‍‍‌‍‍‍‍‌‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‌‍‌‍‌‌‍‌‍‌‌‍‍‌‍‌‌‌‌‍‍‍‍
+‍‌‌‍‌‍‌‍‌‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‍‍‍‌‍‍‍‌‍‌‍‍‍‍‍‌‌‌‍‍‍‌‌‍‍‌‍‍‍‌‌‍‌‍‌‌‌‌‍‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‍‌‌‍‍‌‍‍‌‌‌‍‌‌‍‍‌‍‌‍‌‍‍‍‌‍‌‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‍‍‍‌‍‍‍‍‍‍‌‍‍‍‍‌‌‌‌‍‌‍‍‍‍‍‌‍‌‌‌‍‍‍‌‌‌‌‍‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‍‌‌‍‍‍‌‌‍‌‍‍‌‌‍‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‌‍‍‌‌‍‌
+#Internet gateway: A horizontally scaled, redudant and highly available VPC component that enables two-way communication
+between your VPC and the internet.
 
 #Security Group:
 
@@ -68,8 +84,9 @@ Automatically adds or remvoes EC2 instances based on demand,schedules, or health
 and control costs.
 
 # Load Balancer ?
-Automatically distributes incoming application traffic across multiple targets. Such as EC2 instances, containers,
+Automatically distributes incoming application traffic across multiple AZs. Such as EC2 instances, containers,
 IP addresses and lambda functions to improve availability, fault tolerance and scalability.
+
 
 # Lambda
 
