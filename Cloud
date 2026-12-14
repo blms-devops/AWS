@@ -41,10 +41,27 @@ Edge Locations: Content is delivered faster because it comes from the Edge Locat
 Local zones: 
 
 # AWS Service categories?
+
 Compute: Run applications (server: EC2, server-less: Lambda)
+Network: VPC, Subnet, Security Groups, Network ACL
 Storage: stores the data (EBS Elastic Block Storage, EFS File Storage, S3: Object Storage)
 Databases: Manage data (Oracle, PostGres, MySql, DynamoDB, RDS)
 Security : Control access (IAM, KMS)
+
+##### Network Services ?
+#VPC: A logically isolated section of AWS where you launch resources in a virtual network you define.
+#Subnet: Sections of a VPC used to organize resources.
+#Internet gateway: A horizontally scaled, redudant and highly available VPC component that enables two-way communication between your VPC and the internet.
+
+#Security Group:
+
+#Network Access Control List (NACL):
+
+#####Compute Services
+
+#EC2:
+
+#Vertical/Horizantal Scaling:
 
 # EC2 Autoscaling ?
 Automatically adds or remvoes EC2 instances based on demand,schedules, or health checks to keep your app available
@@ -54,15 +71,11 @@ and control costs.
 Automatically distributes incoming application traffic across multiple targets. Such as EC2 instances, containers,
 IP addresses and lambda functions to improve availability, fault tolerance and scalability.
 
-# Network Services ?
-VPC: A logically isolated section of AWS where you launch resources in a virtual network you define.
-Subnets: Sections of a VPC used to organize resources.
-internet gateway: A horizontally scaled, redudant and highly available VPC component that 
-enables two-way communication between your VPC and the internet.
+# Lambda
 
+# ECS
 
-
-
+# EKS
 
 
 
