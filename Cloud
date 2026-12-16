@@ -85,6 +85,14 @@ It supports:
 #EC2:
 
 #Vertical/Horizantal Scaling:
+Horizontal Scaling vs Vertical Scaling in AWS
+Scaling means increasing or decreasing computing resources based on application demand.
+In AWS, scaling helps your application handle more users, more traffic, and more workload.
+There are two main types of scaling:
+1. HorizontalScaling(Scale Out/Scale In): Horizontal scaling means adding or removing servers based on workload.
+In simple words: Instead of increasing the power of one server, add more servers.
+2. VerticalScaling(Scale Up /Scale Down): Vertical scaling means increasing or decreasing the capacityof an existing server.
+In simple words: Increase the power of one server instead of adding more servers.
 
 # EC2 Autoscaling ?
 Automatically adds or remvoes EC2 instances based on demand,schedules, or health checks to keep your app available
@@ -103,7 +111,10 @@ scaling,‍‍‌‌ and‍‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍�
 
 With‌‌‌‍‌ fully‍‌‍ managed‌ services‍‌‌‌ like‍‌‌‍ AWS‌‌‌‍ Lambda,‌‌‍ you‌‌ don’t‍‍‍‍ manage‍‍‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‌‍‌‌‍‍‍‌‍‍‌‍‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‌‍‍‍‍‍‌‌‌‍‌‌‍‌‍‍‌‌‍‌‍‌‍‍‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‍‌‍ any‍ servers‌‌ at‌‍‌ all.‌‍‍‍ You‍‍‌‍ upload‌‌ your‍‌ code,‌‍‌‍‌‌‌‌‍‌
 and‍‍‍ AWS‌‌‍‍‌ takes‌‌‌‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‌‍‌‌‍‍‍‌‍‍‌‍‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‍‌‌‌‌‌‍‍‍‍‍‌‍‌‍‍‍‍‌‍‍‍‌‍‍‌‌‍‌‌‍‌‍‌‍‌‌‍‍‌ care‌‌‌‍ of‍‌ the‌‌‍ rest,‍‍‌‍‌ including‍‌‍‌‍ infrastructure,‌‍‍‌‍‍‍‍ scaling,‌‍‍‌‌ and‌‌‌‌ availability.‌‌‌‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‌‍‌‌‍‍‍‌‍‍‌‍‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‌‌‌‍‍‌‍‍‍‍‍‌‌‍‍‌‍‌‍‍‍‍‍‍‍‌‍‌‍‍‌‌‌‍‍‍‍‌‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‍‍‍‍‌‍‍‍‍‌‌‍‌‌‍‌‍‌‍‍‍‌‍‍‍‍‍‌‌‍‍‌‍‌‍‍‌‍‌‍‍‍‍‍‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‍‍‍‍‌‌‌‍‍‍‌‌‌‍‍‌‍‍‍‍‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‍‌‍
-# Lambda
+
+# Lambda: AWS Lambda is a serverless computing service provided by Amazon Web Services (AWS).
+It allows you to run code without creating, managing, or maintaining servers.
+
 
 # ECS
 
