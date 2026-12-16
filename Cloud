@@ -33,15 +33,17 @@ import directly into your own s/w applications.
 # AWS Global Infrastructure ?
 Is the worldwide physical network of data centers, servers, networking equipment, and cloud facilities that Amazon
 uses to provide cloud services.
-Regions:  A Region is a geographical area containing AWS data centers.
+
+Regions:  A Region is a separate geographical area where AWS has built its cloud infrastructure.
+
 Availability zones:
- AZs‌‍‌‍‍ consist‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‌‍‌‍‌‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‍‌‍‍‍‌‌‍‌‌‌‍‌‌‌‍‍‍‌‌‌‍‍‍‌‌‍‍‌‍‌‍‌‍‍ of‌‍ one‌‌ or‍‍ more‌‌‌ discrete‌‌‌‌‌‌ data‌‌‌‌‍‍ centers,‌‌‍‍‌ each‍‌‌‍ with‌‌‌ redundant‌‌‌‌ power,‌‍‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‌‍‌‍‌‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‍‌‌‌‌‌‌‌‍‌‌‍‌‌‍‍‍‍‌‌‌‌‌‍‍‍‌‍‌‌‌‌‌‌‍‌‌‌‍ networking,‌‌‍‌‍‍ and‌‌‌ connectivity,‍‍‌‍‍ 
-and‌‍‌‍ housed‌‍‌‍ in‌‍‌‍ separate‍‌‌‍‌ facilities.‌‌‌‌‍‍ Using‌‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‌‍‌‍‌‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‌‌‍‌‍‍‍‍‍‍‍‌‌‍‌‌‌‌‍‍‍‌‍‍‌‍‌‍‌‌‍‌ multiple‌‍‌ AZs‌‌‌ can‌‌‌‌ protect‍ your‍‌‌‌ applications‍‍‍‍ from‍‍ the‍‌ failure‌ 
-of‌ a‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‌‍‌‍‌‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‍‍‍‌‍‍‍‍‍‍‍‌‌‌‌‌‌‌‍‌‌‌‌‌‍‌‍‌‌‌‌‌‌‌‍‍‍‍‍ single‍‌‍‌ location‍‍‍ in‍‌ the‌ Region.‍‌‌‌‍‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‍‌‌‍‍‌‍‌‌‍‍‌‍‌‌‌‌‍‌‌‌‌‌‌‍‌‌‍‍‌‍‍‌‍‌‌‍
-an AZ is an isolated infrastructure location within that Region.
+An Availability Zone is one or more physically separate data centers within an AWS Region.
+Each AZ has independent power, networking, and connectivity infrastructure. A Region contains multiple AZs.
+
 Edge Location:Content is delivered faster because it comes from the Edge Location nearest to the user,not the origin server.
 Edge‌‌‌ locations,‌‌‍‌‌‌‌‌ are‍‍ part‍‍‍‍ of‍‍‍ the‍‌ AWS‌‌‍‍‌ content‌‌‍‌ delivery‌‌‍‍‍ network‍‌ (CDN).‌‍‍‍‌‍ 
 They‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‍‍‍‌‍‌‍‍‍‌‍‌‌‍‍‌‍‌‍‌‍‌‍‌‌‍‌‍‌‌‍‍‌‍‍‌‌‌‍‍‍‍‌‌‍‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‍‍‍‍‌‍‌‍‍‍‍‍‍‍‌‍‍‍‍‍‌‌‌‌‌‍‌‌‍‍‍‍‍‌‌‌‌‌‍‌‍‌ are‌‍‍ optimized‌ for‌‌‍‍‌ content‍‌ delivery,‌‍‌‍‌ not‌‌ directly‍‍‍ tied‍‌‍ to‍‌‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‍‍‍‌‍‌‍‍‍‌‍‌‌‍‍‌‍‌‍‌‍‌‍‌‌‍‌‍‌‌‍‍‌‍‍‌‌‌‍‍‍‍‌‌‍‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‌‍‌‌‌‍‍‌‍‌‌‌‌‌‌‌‍‌‍‍‌‍‍‌‍‌‌‌‍‌‌‌‌‍‍‍‍‌‍‍‌‍‌‌‍ Availability‌‍‌‌ Zones.‍‌‌‍‌‌‌‍‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‌‍‍‌‌‌‍‍‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‍‍‌‍‍‌‌‍‌‌‍‌‍‍‌‌‌‍‍
+
 Local zones: A Local Zone is an extension of an AWS Region that places AWS services closer to a particular city.
 Suppose your application is hosted in the US East (N. Virginia) Region, but your customers are in Los Angeles.
 A Local Zone in Los Angeles can help run certain workloads closer to those customers.
@@ -66,12 +68,17 @@ Can‌‍‌‌‌‌ be‍‍ used‍‍‌‍‌ to‌‍ share‍‍‌ publi
 Can‍‌‍‍ be‌‍‌‍ used‍‍‍‍ to‌‌‌‍ organize‌‌ your‍‌ resources‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‌‍‌‍‌‌‍‍‍‍‌‌‌‌‌‌‍‌‍‍‍‌‍‌‌‌‌‍‌‍‍‍‌‍‌‍‌‍‍‌‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‍‌‍‌‍‍‌‌‍‍‌‌‍‌‍‍‌‍‌‍‌‍‌‌‌‌‍‌‌‍‌‍‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‌‍‌‍‌‌‍‍‍‍‌‌‌‌‌‌‍‌‍‍‍‌‍‌‌‌‌‍‌‍‍‍‌‍‌‍‌‍‍‌‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‍‌‌‌‌‌‌‌‌‍‌‍‌‍‌‌‌‍‌‌‍‌‌‍‍‌‍‍‌‍‍‍‌‌‌‍‍‌‌‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‍‌‍‌‌‌‌‍‍‍‍‍‍‍‌‌‌‌‍‌‍‌‌‍‍‍‍‍‌‌‌‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌
 Can‍‍‌‌‌‍‍ be‍‍‍ used‍‌‌ to‍‌‍‌ isolate‌‌‌‌ resources‌‍ and keep‍‍ them‌‌‍‌‍ private‌‌‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‌‌‍‍‌‍‌‌‍‌‌‌‌‍‍‍‍‍‌‌‍‍‍‌‌‌‌‌‍‍‍‌‌‌‍‌‍‌‌‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‍‌‍‍‍‍‌‌‌‌‌‍‌‍‍‍‍‌‌‌‌‌‍‍‌‌‍‌‍‌‍‍‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‌‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‌‌‍‍‌‍‌‌‍‌‌‌‌‍‍‍‍‍‌‌‍‍‍‌‌‌‌‌‍‍‍‌‌‌‍‌‍‌‌‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‍‌‌‌‌‌‌‍‌‍‍‍‌‌‌‌‍‍‌‌‌‍‌‌‌‌‌‌‌‌‌‍‍‌‍‍‍‍‌‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‌‍‌‍‌‌‍‌‍‌‌‍‍‌‍‌‌‌‌‍‍‍‍
 ‍‌‌‍‌‍‌‍‌‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‍‍‍‌‍‍‍‌‍‌‍‍‍‍‍‌‌‌‍‍‍‌‌‍‍‌‍‍‍‌‌‍‌‍‌‌‌‌‍‌‍‍‍‍‍‌‌‍‍‌‍‍‍‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‍‌‌‍‍‌‍‍‌‌‌‍‌‌‍‍‌‍‌‍‌‍‍‍‌‍‌‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‍‍‍‌‍‍‍‍‍‍‌‍‍‍‍‌‌‌‌‍‌‍‍‍‍‍‌‍‌‌‌‍‍‍‌‌‌‌‍‌‍‍‌‍‍‍‌‌‌‌‌‌‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‍‌‌‍‍‍‌‌‍‌‍‍‌‌‍‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‌‍‍‌‌‍‌
-#Internet gateway: A horizontally scaled, redudant and highly available VPC component that enables two-way communication
-between your VPC and the internet.
+#Internet gateway: It enables two-way communication between your VPC and the internet.
 
 #Security Group:
 
-#Network Access Control List (NACL):
+#Network Access Control List (NACL): 
+It acts as a firewall at the subnet level.
+It supports:
+- Allow rules
+- Deny rules
+- Inbound rules
+- Outbound rules
 
 #####Compute Services
 
@@ -87,7 +94,15 @@ and control costs.
 Automatically distributes incoming application traffic across multiple AZs. Such as EC2 instances, containers,
 IP addresses and lambda functions to improve availability, fault tolerance and scalability.
 
+#
+Unmanaged‍‍‌ services‍‌‌‍ like‌‍‍ Amazon‍‌‍‌ EC2,‍‌‌‌‌‍‌ you‍‌ set‌ up‍‌ and‌ manage‍‍‍ everything:‌‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‌‍‌‍‍‍‌‍‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‍‌‍‌‍‍‍‍‍‌‍‍‍‌‍‌‍‌‌‍‌‌‌‍‍‍‌‌‌‌‍‍‌‍‌‌‍‍‌‌‌‍‍‌‌‍‌‍‍‍‌‍‍‌‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‌‍‍‍‍‍‌‌‌‍‍‌‍‍‌‌‍‌‌‍‌‌‌‍‌‍‍‍‌‍‍‍‍‌‍‍‌‌‍‍‌‌ the‍‌ operating‍‍ system,‌‍‍ security‍‍‌‌ updates,‍‌‌‌
+and‌‌‍‍ network‌‍ settings.‌‌‌‍ AWS‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‌‍‌‍‍‍‌‍‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‍‌‍‌‍‍‍‍‍‌‍‍‍‌‍‌‍‌‌‍‌‌‌‍‍‍‌‌‌‌‍‍‌‍‌‌‍‍‌‌‌‍‍‌‌‍‌‍‍‍‌‍‍‌‌‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‍‌‌‌‌‌‍‍‌‍‍‌‍‌‌‍‌‌‌‌‌‌‍‍‍‍‌‌‍‌‍‌‍‍‌‍‍‌‌‍ only‍‌ takes‌‌‍‌ care‌‍‍ of‌‍ the‌‍ physical‍‌ hardware.‍‍‌ ‌‍‍‌‌‍‌‍‍‍‌‍‍‌‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‌‌‌‍‍‌‍‍‍‍‌‍‍‌‍‍‌‌‌‌‌‍‍‍‌‍‌‍‍‌‍‌‍‌‍‍‌‌‌‌‍‍‌‌‍‌‍‍‍‌‍‍‌‌‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‍‍‍‍‌‍‍‍‍‌‌‍‌‍‍‍‌‍‌‍‍‍‌‌‌‌‍‌‌‍‍‍‌‌‌‌‌‌‍‍‌‍‌‌‍‌‍‍‌‌‍‌‍‍‍‌‍‍‌‌‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‍‍‍‍‌‌‌‍‌‍‍‍‍‍‍‌‍‌‌‍‌‍‍‍‌‍‌‍‌‍‍‍‌‍‌‌‌‍‌
 
+Managed‌‍‍‍‍‍‍ services‍‍ handle‌‌‌ most‌‍‌ of‌‌ the‍ infrastructure‍‍‌ for‍ you,‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‍‍‌‍‌‌‍‍‍‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‌‍‍‍‍‌‌‍‍‍‍‌‌‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‍‌‍‌‌‍‍‍‍‍‍‌‍‍‍‌‍‌‌‍‍‍‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‌‌‌‌‌‍‍‍‌‍‌‍‌‌‍‍‌‍‍‍‌‌‍‍ but‍‍ you‌‍ still‌‌ need‌‍ to‌‌ set‍‌ up‍‍‍ things‍‍ like‌‌‌‍‍‌ deployment‌‌‌‍‌ options,‍‍‌‍‍ 
+scaling,‍‍‌‌ and‍‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‍‍‌‍‌‌‍‍‍‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‌‍‍‍‍‌‌‍‍‍‍‌‌‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‍‌‍‌‌‍‍‍‍‍‍‌‍‍‍‌‍‌‌‍‍‍‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‍‌‌‌‌‌‍‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‌‌‌‌‍‌‍‌‌‌‌‍‌‍‌‌‌ environment‍‍ settings.‌‌‍‍‍ ‍‍‍‌‍‍‍‌‍‌‌‍‍‍‌‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‌‌‌‍‍‌‍‌‍‍‌‌‍‌‍‍‍‌‌‍‍‌‌‌‍‍‍‍‌‌‍‌‌‌‌‍‍‍‍‍‍‍‌‍‍‍‌‍‌‌‍‍‍‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‍‍‍‍‌‍‍‍‍‌‌‍‌‍‍‍‍‍‍‍‌‌‌‌‍‍‌‍‍‌‌‍‌‌‌‍‍‌‍‌‌‍‌‌‍‍‍‍‌‍‍‍‌‍‌‌‍‍‍‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‍‍‍‍‌‌‌‌‌‍‍‍‌‍‌‌‌‍‍‌‍‌‍‌‌‌‌‌‌‌‌‌‍‌‍‍‌‌‍
+
+With‌‌‌‍‌ fully‍‌‍ managed‌ services‍‌‌‌ like‍‌‌‍ AWS‌‌‌‍ Lambda,‌‌‍ you‌‌ don’t‍‍‍‍ manage‍‍‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‌‍‌‌‍‍‍‌‍‍‌‍‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‌‍‍‍‍‍‌‌‌‍‌‌‍‌‍‍‌‌‍‌‍‌‍‍‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‍‌‍ any‍ servers‌‌ at‌‍‌ all.‌‍‍‍ You‍‍‌‍ upload‌‌ your‍‌ code,‌‍‌‍‌‌‌‌‍‌
+and‍‍‍ AWS‌‌‍‍‌ takes‌‌‌‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‌‍‌‌‍‍‍‌‍‍‌‍‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‍‌‌‌‌‌‍‍‍‍‍‌‍‌‍‍‍‍‌‍‍‍‌‍‍‌‌‍‌‌‍‌‍‌‍‌‌‍‍‌ care‌‌‌‍ of‍‌ the‌‌‍ rest,‍‍‌‍‌ including‍‌‍‌‍ infrastructure,‌‍‍‌‍‍‍‍ scaling,‌‍‍‌‌ and‌‌‌‌ availability.‌‌‌‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‌‍‌‌‍‍‍‌‍‍‌‍‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‌‌‍‌‍‌‍‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‌‌‌‍‍‌‍‍‍‍‍‌‌‍‍‌‍‌‍‍‍‍‍‍‍‌‍‌‍‍‌‌‌‍‍‍‍‌‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‍‍‍‍‌‍‍‍‍‌‌‍‌‌‍‌‍‌‍‍‍‌‍‍‍‍‍‌‌‍‍‌‍‌‍‍‌‍‌‍‍‍‍‍‍‌‌‍‍‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‍‍‍‍‌‌‌‍‍‍‌‌‌‍‍‌‍‍‍‍‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‍‌‍
 # Lambda
 
 # ECS
