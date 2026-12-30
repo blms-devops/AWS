@@ -1,0 +1,15 @@
+                                                 VPC
+
+go to your vpcs -> create vpc -> mention ipv4 cidr (10.0.0.0/16) -> create vpc
+go to subnets -> crate subnet -> select your vpc ( vpc-01) -> subnet name -> select AZ -> 
+mention ipv4 subnet cidr (10.0.0.0/24) -> create subnet 
+Internet Gate Way -> create igw -> name -> create igw -> (attach to vpc) Actions -> attach to VPC -> slect vpc 
+Route Table ( to guide what ips allowed and attach to vpc) -> create RT -> name -> attach to vpc -> crate rt ->
+Actions -> edit Routes (to allow all incoming traffic[already local route ip is there]) -> add route -> 0.0.0.0/0 -> 
+Target -> IGW -> mention vpc -> save changes ->Now add route table to subnet ->
+goto actions or select subnet associations -> Edit subnet Associations -> select subnet -> save associations
+Create Instances -> name -> select one OS -> key pair name (give any name) my-ec2-key-01 & RSA & .pem -> select 
+network settings -> edit -> select specific vpc -> Enable to Auto assign Public IP -> In Security group add another 
+sg rule -> Type (in companies there is specific TCP, here we mention all traffic ) -> Source Type Anywhere ->
+Configure storage 20 -> Launch Instance 
+Go to all instances -> select your instance -> connect -> connect 
