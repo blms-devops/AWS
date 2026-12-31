@@ -1,3 +1,10 @@
+#EC2?
+create, manage and monitor virtual servers in the cloud.
+#EC2 Instace? 
+is a virtual server you rent in AWS EC2 to run code, host apps or do heavy computing without buying physical h/w.
+AMI (Amazon Machine Image)?
+The template that sets your OS (Linux, Windows, macOS, etc.) and preinstalled software.
+
 # What is Cloud computing ? what are benefits in it?
  Cloud computing is the on-demand delivery of IT resources over the internet with pay-as-you-go pricing.
 Benefits are cost savings, security, scalability and flexibility.
