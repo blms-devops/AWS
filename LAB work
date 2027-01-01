@@ -6,7 +6,8 @@ mention ipv4 subnet cidr (10.0.0.0/24) -> create subnet
 Internet Gate Way: -> create igw -> name -> create igw -> (attach to vpc) Actions -> attach to VPC -> slect vpc 
 Route Table: ( to guide what ips allowed and attach to vpc) -> create RT -> name -> attach to vpc -> crate rt ->
 Actions -> edit Routes (to allow all incoming traffic[already local route ip is there]) -> add route -> 0.0.0.0/0 -> 
-Target -> IGW -> mention vpc -> save changes ->Now add route table to subnet ->
+Target -> IGW -> mention igw-name -> save changes ->
+Now add route table to subnet:  
 goto actions or select subnet associations -> Edit subnet Associations -> select subnet -> save associations
 Create Instances: -> name -> select one OS -> key pair name (give any name) my-ec2-key-01 & RSA & .pem -> select 
 network settings -> edit -> select specific vpc -> Enable to Auto assign Public IP -> In Security group add another 
@@ -25,4 +26,21 @@ Now test in OS to vpc conn'n with ping
 
 To delete 
 To delete you can't directly delete VPC. first we need to delete instances -> peering connection -> VPC 
+
+                                              LOAD BALANCER
+
+[A load balancer lives inside a single Virtual Private Cloud (VPC) and routes traffic directly to resources within 
+that same private network. subnet must be different for different AZs.]
+for load balancer we need to create 2 or 3 servers.
+[process: 2 servers - Application run (apache or nginx)- traffic distribution]
+[1. You launch two or more servers (EC2 instances)& install the exact same application on each—such as a simple Nginx
+   or Apache web server displaying a test webpage.
+2. You place both servers into a Target Group.
+3. When you visit the Load Balancer's URL in your browser, it automatically routes your request to one of those
+   web servers. If one server goes down, it sends all traffic to the healthy one.]
+   
+1: Create vpc, subnet and IGW.
+2: create 2 EC2 instances in different AZs. 
+
+
 
